@@ -1,22 +1,22 @@
 date,city,commodity,unit_pack,current_pack_price,ma_30d,min_90d,max_90d,predicted_14d_price,expected_change_pct,prob_increase_pct,signal,reason
-2026-12-02,Bengaluru,Basmati Rice,25 kg Bag,2118.75,2100.9,1905.75,2154.75,2081.92,-1.74,29,WAIT,Softening 14-day mandi trend | Fresh harvest arrival expected to soften prices
-2026-12-02,Bengaluru,Chana Dal,50 kg Bori,4107.0,4190.47,3850.0,4322.5,4140.88,0.82,64,BUY NORMAL,Trading below 30-day average | Upward 14-day mandi trend | Normal seasonal supply
-2026-12-02,Bengaluru,Mustard Oil,15 L Tin,2255.55,2292.87,2084.7,2353.8,2298.75,1.92,76,STOCK UP,Trading below 30-day average | Softening 14-day mandi trend | Upcoming festive/wedding demand for this item
-2026-12-02,Bengaluru,Refined Oil,15 L Tin,1868.55,1854.99,1734.9,1915.65,1927.68,3.16,70,STOCK UP,Upward 14-day mandi trend | Upcoming festive/wedding demand for this item
-2026-12-02,Bengaluru,Sugar,50 kg Bori,2207.0,2211.17,1967.0,2261.0,2184.31,-1.03,46,BUY NORMAL,Softening 14-day mandi trend | Normal seasonal supply
-2026-12-02,Bengaluru,Toor Dal,50 kg Bori,7271.5,7177.0,6889.5,7473.5,7404.52,1.83,53,BUY NORMAL,Upward 14-day mandi trend | Normal seasonal supply
-2026-12-02,Bengaluru,Wheat Atta,50 kg Bori,1696.0,1706.97,1533.0,1771.5,1668.83,-1.6,45,BUY NORMAL,Softening 14-day mandi trend | Normal seasonal supply
-2026-12-02,Delhi,Basmati Rice,25 kg Bag,2104.75,2130.95,1891.75,2188.25,2058.14,-2.21,37,WAIT,Trading below 30-day average | Softening 14-day mandi trend | Fresh harvest arrival expected to soften prices
-2026-12-02,Delhi,Chana Dal,50 kg Bori,4055.0,4037.37,3696.5,4344.0,4085.09,0.74,52,BUY NORMAL,Upward 14-day mandi trend | Normal seasonal supply
-2026-12-02,Delhi,Mustard Oil,15 L Tin,2196.75,2211.18,2060.4,2279.7,2256.45,2.72,75,STOCK UP,Upward 14-day mandi trend | Upcoming festive/wedding demand for this item
-2026-12-02,Delhi,Refined Oil,15 L Tin,1861.05,1890.2,1690.65,1929.75,1892.2,1.67,74,STOCK UP,Trading below 30-day average | Softening 14-day mandi trend | Upcoming festive/wedding demand for this item
-2026-12-02,Delhi,Sugar,50 kg Bori,2092.5,2067.22,1908.0,2133.0,2106.75,0.68,47,BUY NORMAL,Upward 14-day mandi trend | Normal seasonal supply
-2026-12-02,Delhi,Toor Dal,50 kg Bori,6968.0,6992.73,6458.0,7224.0,6891.36,-1.1,46,BUY NORMAL,Softening 14-day mandi trend | Normal seasonal supply
-2026-12-02,Delhi,Wheat Atta,50 kg Bori,1636.5,1651.22,1527.5,1697.0,1634.85,-0.1,54,BUY NORMAL,Softening 14-day mandi trend | Normal seasonal supply
-2026-12-02,Lucknow,Basmati Rice,25 kg Bag,2013.75,2040.76,1759.25,2081.25,1978.19,-1.77,40,WAIT,Trading below 30-day average | Softening 14-day mandi trend | Fresh harvest arrival expected to soften prices
-2026-12-02,Lucknow,Chana Dal,50 kg Bori,3968.5,3975.53,3454.5,4060.5,4013.0,1.12,56,BUY NORMAL,Upward 14-day mandi trend | Normal seasonal supply
-2026-12-02,Lucknow,Mustard Oil,15 L Tin,2044.35,2118.02,1906.35,2175.0,2063.02,0.91,78,STOCK UP,Trading below 30-day average | Softening 14-day mandi trend | Upcoming festive/wedding demand for this item
-2026-12-02,Lucknow,Refined Oil,15 L Tin,1842.0,1819.79,1658.85,1843.35,1881.1,2.12,63,BUY NORMAL,Upward 14-day mandi trend | Upcoming festive/wedding demand for this item
-2026-12-02,Lucknow,Sugar,50 kg Bori,1946.0,1978.68,1932.5,2065.5,1927.99,-0.93,54,BUY NORMAL,Trading below 30-day average | Softening 14-day mandi trend | Normal seasonal supply
-2026-12-02,Lucknow,Toor Dal,50 kg Bori,6811.5,6801.95,6203.5,7090.0,6811.83,0.0,49,BUY NORMAL,Upward 14-day mandi trend | Normal seasonal supply
-2026-12-02,Lucknow,Wheat Atta,50 kg Bori,1639.5,1647.4,1506.0,1691.5,1648.8,0.57,55,BUY NORMAL,Upward 14-day mandi trend | Normal seasonal supply
+2026-12-04,Bengaluru,Basmati Rice,25 kg Bag,2103.0,2099.26,1904.0,2154.75,2056.64,-2.2,30,WAIT,Softening 14-day mandi trend | Fresh harvest arrival expected to soften prices
+2026-12-04,Bengaluru,Chana Dal,50 kg Bori,4076.5,4187.23,3844.0,4325.5,4091.24,0.36,65,STOCK UP,Trading below 30-day average | Upward 14-day mandi trend | Normal seasonal supply
+2026-12-04,Bengaluru,Mustard Oil,15 L Tin,2239.05,2291.15,2082.9,2354.7,2271.52,1.45,77,STOCK UP,Trading below 30-day average | Softening 14-day mandi trend | Upcoming festive/wedding demand for this item
+2026-12-04,Bengaluru,Refined Oil,15 L Tin,1854.6,1853.54,1733.55,1916.7,1904.8,2.71,71,STOCK UP,Upward 14-day mandi trend | Upcoming festive/wedding demand for this item
+2026-12-04,Bengaluru,Sugar,50 kg Bori,2191.0,2209.48,1966.0,2261.0,2158.38,-1.49,47,BUY NORMAL,Softening 14-day mandi trend | Normal seasonal supply
+2026-12-04,Bengaluru,Toor Dal,50 kg Bori,7218.5,7171.52,6882.5,7491.0,7318.42,1.38,54,BUY NORMAL,Upward 14-day mandi trend | Normal seasonal supply
+2026-12-04,Bengaluru,Wheat Atta,50 kg Bori,1683.5,1705.63,1531.0,1771.5,1648.58,-2.07,46,BUY NORMAL,Trading below 30-day average | Softening 14-day mandi trend | Normal seasonal supply
+2026-12-04,Delhi,Basmati Rice,25 kg Bag,2089.75,2129.39,1890.75,2191.25,2033.92,-2.67,38,WAIT,Trading below 30-day average | Softening 14-day mandi trend | Fresh harvest arrival expected to soften prices
+2026-12-04,Delhi,Chana Dal,50 kg Bori,4025.5,4034.25,3695.5,4350.5,4037.2,0.29,53,BUY NORMAL,Upward 14-day mandi trend | Normal seasonal supply
+2026-12-04,Delhi,Mustard Oil,15 L Tin,2180.7,2209.52,2068.5,2280.15,2229.99,2.26,76,STOCK UP,Trading below 30-day average | Softening 14-day mandi trend | Upcoming festive/wedding demand for this item
+2026-12-04,Delhi,Refined Oil,15 L Tin,1847.55,1888.8,1688.4,1930.2,1869.99,1.21,75,STOCK UP,Trading below 30-day average | Softening 14-day mandi trend | Upcoming festive/wedding demand for this item
+2026-12-04,Delhi,Sugar,50 kg Bori,2077.0,2065.65,1906.5,2134.0,2081.62,0.22,48,BUY NORMAL,Upward 14-day mandi trend | Normal seasonal supply
+2026-12-04,Delhi,Toor Dal,50 kg Bori,6917.0,6987.42,6487.0,7228.5,6808.53,-1.57,47,BUY NORMAL,Trading below 30-day average | Softening 14-day mandi trend | Normal seasonal supply
+2026-12-04,Delhi,Wheat Atta,50 kg Bori,1624.5,1649.88,1525.0,1697.5,1615.33,-0.56,55,BUY NORMAL,Trading below 30-day average | Softening 14-day mandi trend | Normal seasonal supply
+2026-12-04,Lucknow,Basmati Rice,25 kg Bag,1999.25,2039.22,1755.75,2079.5,1954.77,-2.22,41,WAIT,Trading below 30-day average | Softening 14-day mandi trend | Fresh harvest arrival expected to soften prices
+2026-12-04,Lucknow,Chana Dal,50 kg Bori,3940.0,3972.57,3467.5,4061.5,3966.81,0.68,58,BUY NORMAL,Upward 14-day mandi trend | Normal seasonal supply
+2026-12-04,Lucknow,Mustard Oil,15 L Tin,2028.9,2116.39,1905.45,2175.3,2037.45,0.42,75,STOCK UP,Trading below 30-day average | Softening 14-day mandi trend | Upcoming festive/wedding demand for this item
+2026-12-04,Lucknow,Refined Oil,15 L Tin,1828.8,1818.42,1657.2,1843.8,1859.5,1.68,64,BUY NORMAL,Softening 14-day mandi trend | Upcoming festive/wedding demand for this item
+2026-12-04,Lucknow,Sugar,50 kg Bori,1931.0,1977.12,1923.5,2068.0,1903.58,-1.42,55,BUY NORMAL,Trading below 30-day average | Softening 14-day mandi trend | Normal seasonal supply
+2026-12-04,Lucknow,Toor Dal,50 kg Bori,6762.0,6796.77,6201.0,7094.0,6731.48,-0.45,50,BUY NORMAL,Softening 14-day mandi trend | Normal seasonal supply
+2026-12-04,Lucknow,Wheat Atta,50 kg Bori,1627.5,1646.13,1505.5,1677.5,1629.28,0.11,56,BUY NORMAL,Trading below 30-day average | Upward 14-day mandi trend | Normal seasonal supply
